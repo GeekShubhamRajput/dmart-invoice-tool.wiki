@@ -2,11 +2,9 @@ Welcome to the dmart-invoice-tool wiki!
 
 # Usage
 1. Make sure you have Ruby installed. Check by running:
-`ruby -v
-`
+  `ruby -v`
 2. Run the program:
-`ruby invoice_printer.rb
-`
+  `ruby invoice_printer.rb`
 3. Follow the prompts:
 * Enter the item name, quantity, and rate.
 * After each item, you will be asked if you want to add another item.
